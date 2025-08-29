@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<!-- Curriculum utilizando estilo CSS - Prof Paulo Camargo - 12/12/22 SENAI UNID 1.18 Santo André-SP -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Currículo Andrei Vicente</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hubballi&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <script src="https://kit.fontawesome.com/02cf9fe2d7.js" crossorigin="anonymous"></script>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    #Cabecalho {
+      background-color: rgb(94, 0, 176);
+      margin-top: 50px;
+      margin-bottom: 50px;
+      font-family: 'Hubballi', cursive;
+    }
+
+    #nomeEtitulo {
+      background-color: white;
+      width: 500px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    #nomeEtitulo h1, h2 {
+      margin: 0;
+    }
+
+    h1, h2, h3 {
+      text-transform: uppercase;
+    }
+
+    #contato {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    #contato i {
+      width: 30px;
+      color: rgb(255, 166, 0);
+    }
+
+    #recipiente {
+      display: grid;
+      grid-template-columns: 30% auto;
+      grid-column-gap: 20px;
+      padding: 0 20px;
+    }
+
+    #Barra_lateral, #content {
+      display: flex;
+      flex-direction: column;
+      row-gap: 20px;
+    }
+
+    .cartao h3 {
+      font-family: 'Hubballi', cursive;
+    }
+
+    .cartao {
+      font-family: Montserrat, sans-serif;
+      border: 5px solid gray;
+      border-radius: 15px;
+      padding: 20px;
+    }
+
+    .media {
+      margin-top: 20px;
+    }
+
+    img {
+      display: block;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div id="Cabecalho">
+    <div id="nomeEtitulo">
+      <h1>Andrei Vicente dos Santos</h1>
+      <h2>Desenvolvedor de Sistemas</h2>
+    </div>
+  </div>
+
+  <div id="recipiente">
+    <!-- Lateral -->
+    <div id="Barra_lateral">
+      <div class="cartao">
+        <h3>Contato</h3>
+        <ul id="contato">
+          <li><img width="100" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3rYxnC6obrLI9EVW9wW3L70kr9p7lBOn8xNWluum9SUcNaXnEB2ABnaDOgsZCEO6AunQ&usqp=CAU" alt="Foto de Perfil"></li>
+          <li><i class="fa-solid fa-envelope"></i> andreivcnt@gmail.com.br</li>
+          <li><i class="fa-solid fa-phone"></i> 11 95564 3359</li>
+          <li><i class="fa-solid fa-location-pin"></i> Santo André - SP</li>
+        </ul>
+      </div>
+
+      <div class="cartao">
+        <h3>Habilidades</h3>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+
+      <div class="cartao">
+        <h3>Formação Acadêmica</h3>
+        <ul>
+          <li>Analista de Sistemas</li>
+          <li>Programador de Software</li>
+          <li>Design de Jogos e fotos</li>
+        </ul>
+      </div>
+
+      <div class="cartao">
+        <h3>Links</h3>
+        <ul>
+          <li><a target="_blank" href="https://linkedin.com">Linkedin</a></li>
+          <li><a target="_blank" href="https://apinfo.com">Apinfo</a></li>
+          <li><a target="_blank" href="https://vagas.com.br">Vagas.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Conteúdo principal -->
+    <div id="content">
+      <div class="cartao">
+        <h3>Sobre mim</h3>
+        <p>Experiência em software, edição de fotos com mais de 500 anos, orientador e amigável...</p>
+      </div>
+
+      <div class="cartao">
+        <h3>Experiências Profissionais</h3>
+
+        <p><b>Empresa Tecnologia Guru's CO. LTDA - Jan/19 a Dez/22</b><br>Realizado projeto de datacenter da empresa</p>
+        <ul>
+          <li>Técnico de Desenvolvimento</li>
+          <li>Desenvolvedor de software</li>
+        </ul>
+
+        <p><b>Empresa Desenvolvetech Guru's CO. LTDA - Jan/18 a Dez/18</b><br>Realizado projeto de migração dos servidores para nuvem</p>
+        <ul>
+          <li>Técnico de Desenvolvimento</li>
+          <li>Desenvolvedor de software</li>
+        </ul>
+
+        <b>Vídeo com as minhas habilidades</b>
+        <div class="media">
+          <iframe width="100%" height="315" src="https://www.youtube.com/embed/C4R8o3kdggg&list=RDC4R8o3kdggg&start" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
